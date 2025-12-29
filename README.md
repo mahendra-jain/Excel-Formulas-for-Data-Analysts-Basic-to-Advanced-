@@ -1,4 +1,4 @@
-# 📊 Excel Formulas for Data Analysts (3+ Years Experience)
+# 📊 Excel Formulas for Data Analysts
 
 This document contains **essential Excel formulas** required for a Data Analyst,  
 structured from **daily-use → advanced**, with **clear syntax and usage**.
@@ -503,13 +503,3 @@ Formula:
 
 How to use:  
 =CHOOSE(A2,"Low","Medium","High")
-
----
-
-## 📌 FINAL NOTES
-
-- Focus on daily-use formulas first
-- Combine Excel with SQL & BI tools
-- Power Query can replace many formulas
-
-⭐ Star the repo if this helped you
